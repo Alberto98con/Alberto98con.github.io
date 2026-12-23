@@ -29,13 +29,15 @@
   --margen: clamp(1.25rem, 4.5vw, 3.5rem);
   --aire: clamp(4.5rem, 9vw, 8.5rem);
   --cabecera: 4.75rem;
+  --ancho: max(77rem, min(84vw, 100rem));
   --salida: cubic-bezier(.22, 1, .36, 1);
 }
 
 *, *::before, *::after { box-sizing: border-box; }
 * { margin: 0; }
 [hidden] { display: none !important; }
-html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; scroll-padding-top: calc(var(--cabecera) + 1.5rem); interpolate-size: allow-keywords; }
+/* A partir de 1600 px todo crece poco a poco (letra, espacios y fotos) para aprovechar las pantallas grandes. */
+html { font-size: clamp(100%, 100% + (100vw - 1600px) * .0055, 150%); -webkit-text-size-adjust: 100%; text-size-adjust: 100%; scroll-padding-top: calc(var(--cabecera) + 1.5rem); interpolate-size: allow-keywords; }
 body { background: var(--fondo); color: var(--tinta); font: 400 1.125rem/1.6 var(--textos); -webkit-font-smoothing: antialiased; overflow-wrap: break-word; }
 img, svg { display: block; max-width: 100%; height: auto; }
 h1, h2, h3, h4 { font-family: var(--titulos); font-weight: 400; line-height: 1.12; letter-spacing: -.028em; text-wrap: balance; }
@@ -51,7 +53,7 @@ button, input { font: inherit; color: inherit; }
 :focus-visible { outline: 3px solid var(--azul); outline-offset: 3px; border-radius: .25rem; }
 .sobre-noche :focus-visible, .pie :focus-visible { outline-color: #6fe9bd; }
 
-.ancho { width: min(100% - 2 * var(--margen), 77rem); margin-inline: auto; }
+.ancho { width: min(100% - 2 * var(--margen), var(--ancho)); margin-inline: auto; }
 .seccion { padding-block: var(--aire); }
 .entradilla { color: var(--tinta-suave); font-size: 1.25rem; line-height: 1.5; max-width: 36rem; }
 .icono { width: 1.5rem; height: 1.5rem; fill: currentColor; flex: none; }
@@ -101,18 +103,28 @@ a:hover > .enlace .icono, .enlace:hover .icono { translate: .3rem 0; }
 
 /* ---------- Portada: el perfil del logotipo mirando a la foto ---------- */
 /* --izq: borde izquierdo del perfil. --orilla: el mismo margen derecho que el resto de la página. */
-.portada { --alto: clamp(14.5rem, 74vw, max(25rem, 48vw)); --izq: calc(var(--margen) - .36 * var(--alto)); --orilla: max(var(--margen), 50% - 38.5rem); position: relative; overflow: clip visible; margin-top: clamp(1.25rem, 3vw, 2.25rem); padding-top: var(--alto); }
+.portada { --alto: clamp(14.5rem, 74vw, max(25rem, 48vw)); --izq: calc(var(--margen) - .36 * var(--alto)); --orilla: max(var(--margen), 50% - var(--ancho) / 2); position: relative; overflow: clip visible; margin-top: clamp(1.25rem, 3vw, 2.25rem); padding-top: var(--alto); }
 .portada__foto { position: absolute; top: 0; right: var(--orilla); left: calc(var(--izq) + .53 * var(--alto)); height: var(--alto); overflow: hidden; border-radius: 0 1.5rem 1.5rem 0; }
 .portada__foto img { width: 100%; height: 100%; object-fit: cover; object-position: var(--enfoque, 50% 50%); }
 .portada__perfil { position: absolute; top: -1px; left: var(--izq); height: calc(var(--alto) + 2px); width: auto; max-width: none; aspect-ratio: 380 / 400; view-transition-name: perfil; }
 .portada__texto { position: relative; padding: 2rem var(--margen) 0; }
 .portada__texto > p:not([class]) { color: var(--tinta-suave); font-size: 1.1875rem; line-height: 1.5; max-width: 32rem; margin-top: 1.25rem; }
 .portada .acciones { margin-top: 1.75rem; }
+/* --texto: ancho de la columna de texto. El perfil va pegado a ella, y la foto ocupa todo lo demás. Si la ventana
+   es muy baja, el perfil se aparta lo justo para que la foto no se recorte y las piedras se vean enteras. */
 @media (min-width: 1180px) {
-  .portada { --alto: max(31rem, min(42rem, 100svh - var(--cabecera) - 4.5rem, 46.5vw)); --izq: calc(50% - .74 * var(--alto)); min-height: var(--alto); padding: 0; display: grid; align-items: center; }
-  .portada__texto { width: calc(var(--izq) + .45 * var(--alto)); padding: 0 0 0 max(var(--margen), 50vw - 38.5rem); }
+  .portada { --texto: clamp(25rem, 30vw, 27rem); --alto: max(33rem, min(44rem, 100svh - var(--cabecera) - 5rem, 36vw + 3.5rem)); --izq: max(var(--orilla) + var(--texto) - .44 * var(--alto), 100% - var(--orilla) - 2.28 * var(--alto)); min-height: var(--alto); padding: 0; display: grid; align-items: center; }
+  .portada__texto { width: calc(var(--orilla) + var(--texto)); padding: 0 0 1.5rem var(--orilla); }
+  .portada h1 { font-size: clamp(3rem, 4.2vw, 4.7rem); }
   .portada__texto > p:not([class]) { max-width: calc(100% - 1.25rem); }
   .portada .boton { padding-inline: clamp(1.2rem, 1.75vw, 1.6rem); }
+}
+@media (min-width: 1600px) {
+  .portada__foto { border-radius: 0 2rem 2rem 0; }
+}
+@media (min-width: 1600px) and (max-height: 1100px) and (min-aspect-ratio: 12/5) {
+  .portada { --texto: 36rem; }
+  .portada h1 { font-size: 4.2rem; }
 }
 
 /* ---------- Apertura de las páginas interiores: la foto se ve entera, sin recortes ---------- */

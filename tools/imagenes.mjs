@@ -11,7 +11,7 @@ const sharp = createRequire(process.env.SHARP_DESDE || import.meta.url)('sharp')
 
 // [original, nombre final, anchos, opciones]
 const fotos = [
-  ['Index/zen.jpg', 'piedras-equilibrio', [640, 1000, 1600], { espejo: true }],
+  ['Index/zen.jpg', 'piedras-equilibrio', [640, 1000, 1600, 2400], { espejo: true }],
   ['terapiaGrupal.jpg', 'terapia-grupal', [540, 1080]],
   ['terapia2.jpg', 'sesion-terapia', [540, 1080]],
   ['cafe.webp', 'lectura-cafe', [640, 1296]],
