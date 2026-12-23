@@ -1,308 +1,151 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="es">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <!-- Google Tag Manager -->
-    <script>
-      (function (w, d, s, l, i) {
-        w[l] = w[l] || [];
-        w[l].push({ "gtm.start": new Date().getTime(), event: "gtm.js" });
-        var f = d.getElementsByTagName(s)[0],
-          j = d.createElement(s),
-          dl = l != "dataLayer" ? "&l=" + l : "";
-        j.async = true;
-        j.src = "https://www.googletagmanager.com/gtm.js?id=" + i + dl;
-        f.parentNode.insertBefore(j, f);
-      })(window, document, "script", "dataLayer", "GTM-56KZNXGG");
-    </script>
-    <!-- End Google Tag Manager -->
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pide cita con un psicólogo online o en Consuegra | Seliana Psicología</title>
+  <meta name="description" content="Reserva tu sesión online o presencial en Consuegra (Toledo): elige profesional, día y hora en nuestro calendario, o llámanos al 681 025 888.">
+  <!-- INICIO común:cabeza -->
+  <link rel="canonical" href="https://selianapsicologia.com/calendar">
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <meta name="theme-color" content="#f3faf7">
+  <link rel="preload" href="/fonts/lexend.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/fonts/atkinson.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/css/styles.css">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Seliana Psicología">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:url" content="https://selianapsicologia.com/calendar">
+  <meta property="og:title" content="Pide cita con un psicólogo online o en Consuegra">
+  <meta property="og:description" content="Reserva tu sesión online o presencial en Consuegra (Toledo): elige profesional, día y hora en nuestro calendario, o llámanos al 681 025 888.">
+  <meta property="og:image" content="https://selianapsicologia.com/img/compartir/calendar.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="speculationrules">{"prefetch":[{"where":{"href_matches":"/*"},"eagerness":"moderate"}]}</script>
+  <script src="/js/main.js" defer></script>
+  <script src="https://pdcc.gdpr.es/pdcc.min.js" defer></script>
+  <script src="/js/consentimiento.js" defer></script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Inicio","item":"https://selianapsicologia.com/"},{"@type":"ListItem","position":2,"name":"Citas","item":"https://selianapsicologia.com/calendar"}]}]}</script>
+  <!-- FIN común:cabeza -->
+</head>
+<body>
+  <!-- INICIO común:menú -->
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
+  <header class="cabecera">
+    <div class="ancho cabecera__fila">
+      <a class="cabecera__logo" href="/" aria-label="Seliana Psicología, inicio"><img src="/img/marca/logotipo.svg" alt="" width="211" height="36"></a>
+      <button class="cabecera__abrir" type="button" popovertarget="menu" aria-label="Abrir el menú"><svg class="icono" aria-hidden="true"><use href="/img/iconos.svg#menu"></use></svg></button>
+      <nav class="menu" id="menu" popover aria-label="Principal">
+        <button class="menu__cerrar" type="button" popovertarget="menu" popovertargetaction="hide" aria-label="Cerrar el menú"><svg class="icono" aria-hidden="true"><use href="/img/iconos.svg#cerrar"></use></svg></button>
+        <ul>
+        <li><a href="/">Inicio</a></li>
+        <li><a href="/infanto-juvenil">Infanto-juvenil</a></li>
+        <li><a href="/equipo">Equipo</a></li>
+        <li><a href="https://maps.app.goo.gl/kr43FHaDE1PQ2jXPA" target="_blank" rel="noopener">Ubicación</a></li>
+        <li><a href="/blog">Blog</a></li>
+        <li><a class="boton boton--menu" href="/calendar" aria-current="page">Pedir cita</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <!-- FIN común:menú -->
 
-    <link
-      rel="stylesheet"
-      href="https://maxcdn.bootstrapcdn.com/font-awesome/4.5.0/css/font-awesome.min.css"
-    />
-
-    <title>Seliana Psicologia - Citas</title>
-    <link
-      rel="shortcut icon"
-      href="./images/logotipoP.jpg"
-      type="image/x-icon"
-    />
-    <link rel="stylesheet" href="./css/normalize.css" />
-    <link rel="stylesheet" href="./css/styles.css" />
-
-    <meta name="theme-color" content="#0C1B2A" />
-
-    <!-- Google tag (gtag.js) -->
-    <script
-      async
-      src="https://www.googletagmanager.com/gtag/js?id=G-1X37S8B7BK"
-    ></script>
-    <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag() {
-        dataLayer.push(arguments);
-      }
-      gtag("js", new Date());
-      gtag("config", "G-1X37S8B7BK");
-    </script>
-
-    <!-- Primary Meta Tags -->
-    <meta name="title" content="Seliana Psicologia - Citas" />
-    <meta
-      name="description"
-      content="Reserva tu cita con Seliana Psicologia de forma rapida y sencilla. Elige el dia y la hora que mejor se adapten a ti y comienza tu proceso terapeutico."
-    />
-    <meta
-      name="keywords"
-      content="cita psicologo, reservar sesion, terapia online, psicologo cita previa, Seliana Psicologia, agenda psicologo"
-    />
-    <meta name="robots" content="index, follow" />
-
-    <!-- Open Graph / Facebook -->
-    <meta property="og:type" content="website" />
-    <meta property="og:title" content="Seliana Psicologia - Citas" />
-    <meta
-      property="og:description"
-      content="Reserva tu cita con Seliana Psicologia de forma rapida y sencilla. Elige el dia y la hora que mejor se adapten a ti."
-    />
-    <meta
-      property="og:image"
-      content="https://selianapsicologia.com/images/logotipoG.jpg"
-    />
-    <meta
-      property="og:url"
-      content="https://selianapsicologia.com/calendar.html"
-    />
-    <meta property="og:locale" content="es_ES" />
-
-    <!-- Twitter -->
-    <meta property="twitter:card" content="summary_large_image" />
-    <meta
-      property="twitter:title"
-      content="Seliana Psicologia - Reserva tu cita"
-    />
-    <meta
-      property="twitter:description"
-      content="Reserva tu cita con Seliana Psicologia. Elige el profesional, dia y hora que prefieras y comienza tu camino hacia el bienestar."
-    />
-    <meta
-      property="twitter:image"
-      content="https://selianapsicologia.com/images/logotipoG.jpg"
-    />
-
-    <!-- Canonical URL -->
-    <link rel="canonical" href="https://selianapsicologia.com/calendar.html" />
-
-    <!-- Structured Data - Organization -->
-    <script type="application/ld+json">
-      {
-        "@context": "https://schema.org",
-        "@type": "Organization",
-        "name": "Seliana Psicologia",
-        "url": "https://selianapsicologia.com",
-        "logo": "https://selianapsicologia.com/images/logotipoG.jpg",
-        "contactPoint": {
-          "@type": "ContactPoint",
-          "telephone": "+34-681-025-888",
-          "contactType": "Customer Service",
-          "areaServed": "ES",
-          "availableLanguage": "Spanish"
-        },
-        "sameAs": [
-          "https://www.instagram.com/selianapsicologia",
-          "https://www.facebook.com/selianapsicologia",
-          "https://www.twitter.com/selianapsicologia"
-        ]
-      }
-    </script>
-  </head>
-
-  <body>
-    <!-- Google Tag Manager (noscript) -->
-    <noscript
-      ><iframe
-        src="https://www.googletagmanager.com/ns.html?id=GTM-56KZNXGG"
-        height="0"
-        width="0"
-        style="display: none; visibility: hidden"
-      ></iframe
-    ></noscript>
-    <!-- End Google Tag Manager (noscript) -->
-
-    <!-- Navigation -->
-    <nav class="nav" id="nav">
-      <a href="./index.html" class="nav__logo">Seliana Psicologia</a>
-      <ul class="nav__menu" id="nav-menu">
-        <li><a href="./index.html">Inicio</a></li>
-        <li><a href="./infanto-juvenil.html">Infanto-Juvenil</a></li>
-        <li><a href="./equipo.html">Equipo</a></li>
-        <li>
-          <a
-            href="https://maps.app.goo.gl/kr43FHaDE1PQ2jXPA"
-            target="_blank"
-            rel="noopener"
-            >Ubicacion</a
-          >
-        </li>
-        <li><a href="./calendar.html">Citas</a></li>
-        <li><a href="./blog.html">Blog</a></li>
-      </ul>
-      <button
-        class="nav__toggle"
-        id="nav-toggle"
-        aria-label="Abrir menu de navegacion"
-      >
-        <svg
-          xmlns="http://www.w3.org/2000/svg"
-          viewBox="0 0 24 24"
-          fill="currentColor"
-        >
-          <path
-            fill-rule="evenodd"
-            d="M3 5.25a.75.75 0 0 1 .75-.75h16.5a.75.75 0 0 1 0 1.5H3.75A.75.75 0 0 1 3 5.25Zm0 4.5A.75.75 0 0 1 3.75 9h16.5a.75.75 0 0 1 0 1.5H3.75A.75.75 0 0 1 3 9.75Zm0 4.5a.75.75 0 0 1 .75-.75h16.5a.75.75 0 0 1 0 1.5H3.75a.75.75 0 0 1-.75-.75Zm0 4.5a.75.75 0 0 1 .75-.75h16.5a.75.75 0 0 1 0 1.5H3.75a.75.75 0 0 1-.75-.75Z"
-            clip-rule="evenodd"
-          />
-        </svg>
-      </button>
-    </nav>
-
-    <!-- Hero -->
-    <header class="hero hero--page hero--calendar">
-      <div class="hero__inner">
-        <p class="hero__eyebrow">Citas</p>
-        <h1 class="hero__title">Pide tu sesion ahora</h1>
-        <p class="hero__subtitle">
-          Elige el dia y la hora que mejor se adapten a ti y comienza tu proceso
-          terapeutico.
-        </p>
+  <main id="contenido">
+    <section class="apertura ancho">
+      <div class="apertura__texto">
+        <nav class="migas" aria-label="Estás en"><ol><li><a href="/">Inicio</a></li><li aria-current="page">Citas</li></ol></nav>
+        <h1>Pide tu sesión ahora</h1>
+        <p>Elige el día y la hora que mejor se adapten a ti y comienza tu proceso terapéutico.</p>
       </div>
-    </header>
+      <img class="apertura__foto" src="/img/sesion-terapia-1080.webp" srcset="/img/sesion-terapia-540.webp 540w, /img/sesion-terapia-1080.webp 1080w" sizes="(min-width: 900px) 44rem, 92vw" alt="Conversación entre psicólogo y paciente durante una sesión" width="1080" height="720" fetchpriority="high">
+    </section>
 
-    <main>
-      <!-- Calendar Section -->
-      <div class="calendar-section">
-        <!-- Alberto Google Calendar Appointment Scheduling -->
-        <iframe
-          src="https://calendar.google.com/calendar/appointments/schedules/AcZssZ2jRAIEJbIWepV4kCWJnBWRgKDyMTBh9LaITzhHfI_R5u9lfa8z3mqqMRkPLyVZx51JoLi_p-ig?gv=true"
-          style="border: 0"
-          width="100%"
-          height="600"
-          frameborder="0"
-        ></iframe>
-       
-        <!-- Mari Paz Google Calendar Appointment Scheduling -->
-        <iframe
-          src="https://calendar.google.com/calendar/appointments/schedules/AcZssZ1Ceo6vrsfErYTrjIgCLQPnJ5wlMZI-mphxZC1MjSqa0Hoox4Nh3s9ehJPtVdlFQf3GrB37PTBj?gv=true"
-          style="border: 0"
-          width="100%"
-          height="600"
-          frameborder="0"
-        ></iframe>
-      </div>
-    </main>
-
-    <!-- Footer -->
-    <footer class="footer">
-      <div class="container">
-        <div class="footer__main">
-          <div class="footer__brand">
-            <span class="footer__brand-name">Seliana Psicologia</span>
-            <p class="footer__brand-text">
-              Promoviendo tu bienestar emocional con profesionales cualificados
-              en toda Espana.
-            </p>
-            <div class="footer__social">
-              <a
-                href="https://www.facebook.com/profile.php?id=61567056280449"
-                aria-label="Facebook"
-                ><img src="./images/facebook.svg" alt="Facebook"
-              /></a>
-              <a
-                href="https://www.instagram.com/selianapsicologia/"
-                aria-label="Instagram"
-                ><img src="./images/instagram.svg" alt="Instagram"
-              /></a>
-              <a href="tel:+34681025888" aria-label="WhatsApp"
-                ><img src="./images/whatsapp.svg" alt="WhatsApp"
-              /></a>
-              <a href="https://x.com/SelianaPsico" aria-label="Twitter"
-                ><img src="./images/twitter.svg" alt="Twitter"
-              /></a>
+    <div class="seccion">
+      <div class="ancho">
+        <div class="agendas">
+          <section class="agenda" id="alberto">
+            <div class="agenda__cabeza">
+              <div class="agenda__persona"><img src="/img/alberto-moraleda-520.webp" srcset="/img/alberto-moraleda-160.webp 160w, /img/alberto-moraleda-520.webp 520w" sizes="6rem" alt="" width="1040" height="1040" loading="lazy" decoding="async"><div><h2>Alberto Moraleda</h2><p>Psicólogo General Sanitario</p></div></div>
+              <p class="agenda__especialidad">Psicología sanitaria, neuropsicología, adicciones, trastornos de la conducta alimentaria, terapia de pareja y psicología laboral.</p>
+              <div class="agenda__acciones">
+                <a class="boton" href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ2jRAIEJbIWepV4kCWJnBWRgKDyMTBh9LaITzhHfI_R5u9lfa8z3mqqMRkPLyVZx51JoLi_p-ig?gv=true" target="_blank" rel="noopener" data-agenda="Calendario de citas de Alberto Moraleda">Ver horas disponibles</a>
+                <a class="enlace agenda__externo" href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ2jRAIEJbIWepV4kCWJnBWRgKDyMTBh9LaITzhHfI_R5u9lfa8z3mqqMRkPLyVZx51JoLi_p-ig" target="_blank" rel="noopener" hidden>Abrir en otra pestaña</a>
+              </div>
             </div>
-          </div>
-          <div>
-            <h4 class="footer__heading">Navegacion</h4>
-            <ul class="footer__links">
-              <li><a href="./index.html">Inicio</a></li>
-              <li><a href="./infanto-juvenil.html">Infanto-Juvenil</a></li>
-              <li><a href="./equipo.html">Equipo</a></li>
-            </ul>
-          </div>
-          <div>
-            <h4 class="footer__heading">Servicios</h4>
-            <ul class="footer__links">
-              <li><a href="./calendar.html">Pedir cita</a></li>
-              <li><a href="./blog.html">Blog</a></li>
-              <li>
-                <a
-                  href="https://maps.app.goo.gl/Vbe27phrb9b7k3PU8"
-                  target="_blank"
-                  rel="noopener"
-                  >Ubicacion</a
-                >
-              </li>
-            </ul>
-          </div>
-          <div>
-            <h4 class="footer__heading">Contacto</h4>
-            <ul class="footer__links">
-              <li><a href="tel:+34681025888">681 025 888</a></li>
-              <li><a href="mailto:alberto@selianapsicologia.com">Email</a></li>
-              <li><a href="./aviso-cookies.html">Aviso de cookies</a></li>
-            </ul>
-          </div>
+            <div class="agenda__hueco"></div>
+          </section>
+          <section class="agenda" id="mari-paz">
+            <div class="agenda__cabeza">
+              <div class="agenda__persona"><img src="/img/mari-paz-gonzalez-520.webp" srcset="/img/mari-paz-gonzalez-160.webp 160w, /img/mari-paz-gonzalez-520.webp 520w" sizes="6rem" alt="" width="1040" height="1040" loading="lazy" decoding="async"><div><h2>Mª Paz González Calero</h2><p>Psicóloga Sanitaria</p></div></div>
+              <p class="agenda__especialidad">Psicología e intervención infanto-juvenil, terapia familiar y de pareja, duelo y trauma.</p>
+              <div class="agenda__acciones">
+                <a class="boton" href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ1Ceo6vrsfErYTrjIgCLQPnJ5wlMZI-mphxZC1MjSqa0Hoox4Nh3s9ehJPtVdlFQf3GrB37PTBj?gv=true" target="_blank" rel="noopener" data-agenda="Calendario de citas de Mª Paz González Calero">Ver horas disponibles</a>
+                <a class="enlace agenda__externo" href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ1Ceo6vrsfErYTrjIgCLQPnJ5wlMZI-mphxZC1MjSqa0Hoox4Nh3s9ehJPtVdlFQf3GrB37PTBj" target="_blank" rel="noopener" hidden>Abrir en otra pestaña</a>
+              </div>
+            </div>
+            <div class="agenda__hueco"></div>
+          </section>
         </div>
-      </div>
-      <div class="footer__bottom">
-        <div class="container">
-          <p class="footer__copyright">
-            Todos los derechos reservados &copy; Seliana Psicologia
-          </p>
-        </div>
-      </div>
-    </footer>
-
-    <!-- Cookie Banner -->
-    <div class="cookie-banner" id="cookie-banner">
-      <img src="./images/cookie.svg" alt="Cookie" class="cookie-banner__icon" />
-      <h3 class="cookie-banner__title">Cookies</h3>
-      <p class="cookie-banner__text">
-        Utilizamos cookies propias y de terceros para mejorar nuestros
-        servicios.
-      </p>
-      <div class="cookie-banner__actions">
-        <button class="cookie-banner__accept" id="btn-accept-cookies">
-          De acuerdo
-        </button>
-        <a class="cookie-banner__link" href="./aviso-cookies.html"
-          >Aviso de cookies</a
-        >
+        <section class="contacto" aria-labelledby="otras-formas">
+          <h2 id="otras-formas">¿Prefieres hablar con nosotros?</h2>
+          <ul class="contacto__lista">
+            <li><a class="enlace" href="tel:+34681025888"><svg class="icono" aria-hidden="true"><use href="/img/iconos.svg#telefono"></use></svg> 681 025 888</a></li>
+            <li><a class="enlace" href="https://wa.me/34681025888?text=Hola%2C%20me%20gustar%C3%ADa%20recibir%20informaci%C3%B3n" target="_blank" rel="noopener"><svg class="icono" aria-hidden="true"><use href="/img/iconos.svg#whatsapp"></use></svg> WhatsApp</a></li>
+            <li><a class="enlace" href="mailto:alberto@selianapsicologia.com"><svg class="icono" aria-hidden="true"><use href="/img/iconos.svg#correo"></use></svg> Correo electrónico</a></li>
+          </ul>
+        </section>
       </div>
     </div>
+  </main>
 
-    <!-- Whatsapp -->
-    <a
-      href="https://wa.me/34681025888?text=Hola, me gustaria recibir información"
-      class="float-wa"
-      target="_blank"
-    >
-      <i class="fa fa-whatsapp" style="margin-top: 16px"></i>
-    </a>
-
-    <!-- Scripts -->
-    <script src="./js/main.js" defer></script>
-    <script src="./js/cookies.js"></script>
-  </body>
+  <!-- INICIO común:pie -->
+  <footer class="pie">
+    <div class="ancho pie__rejilla">
+      <div class="pie__marca">
+        <img src="/img/marca/logotipo-claro.svg" alt="Seliana Psicología" width="246" height="42" loading="lazy">
+        <p>Promoviendo tu bienestar emocional con profesionales cualificados en toda España.</p>
+        <ul class="pie__redes">
+          <li><a href="https://www.facebook.com/profile.php?id=61567056280449" target="_blank" rel="noopener" aria-label="Facebook"><svg class="icono" aria-hidden="true"><use href="/img/iconos.svg#facebook"></use></svg></a></li>
+          <li><a href="https://www.instagram.com/selianapsicologia/" target="_blank" rel="noopener" aria-label="Instagram"><svg class="icono" aria-hidden="true"><use href="/img/iconos.svg#instagram"></use></svg></a></li>
+          <li><a href="https://wa.me/34681025888?text=Hola%2C%20me%20gustar%C3%ADa%20recibir%20informaci%C3%B3n" target="_blank" rel="noopener" aria-label="WhatsApp"><svg class="icono" aria-hidden="true"><use href="/img/iconos.svg#whatsapp"></use></svg></a></li>
+          <li><a href="https://x.com/SelianaPsico" target="_blank" rel="noopener" aria-label="X (antes Twitter)"><svg class="icono" aria-hidden="true"><use href="/img/iconos.svg#x"></use></svg></a></li>
+        </ul>
+      </div>
+      <nav aria-labelledby="pie-navegacion">
+        <h2 id="pie-navegacion">Navegación</h2>
+        <ul>
+          <li><a href="/">Inicio</a></li>
+          <li><a href="/infanto-juvenil">Infanto-juvenil</a></li>
+          <li><a href="/equipo">Equipo</a></li>
+          <li><a href="/#servicios">Servicios</a></li>
+          <li><a href="/calendar">Pedir cita</a></li>
+          <li><a href="/blog">Blog</a></li>
+        </ul>
+      </nav>
+      <div>
+        <h2>Contacto</h2>
+        <ul>
+          <li><a href="tel:+34681025888">681 025 888</a></li>
+          <li><a href="mailto:alberto@selianapsicologia.com">alberto@selianapsicologia.com</a></li>
+          <li><a href="https://maps.app.goo.gl/kr43FHaDE1PQ2jXPA" target="_blank" rel="noopener">Calle Santas Justa y Rufina, 48<br>45700 Consuegra (Toledo)</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="ancho pie__final">
+      <p>Todos los derechos reservados © Seliana Psicología</p>
+      <ul>
+        <li><a href="/aviso-legal">Aviso legal</a></li>
+        <li><a href="/aviso-cookies">Política de cookies</a></li>
+        <li><a href="/aviso-cookies" class="pdcc-open-modal">Panel de cookies</a></li>
+      </ul>
+    </div>
+    <a class="whatsapp" href="https://wa.me/34681025888?text=Hola%2C%20me%20gustar%C3%ADa%20recibir%20informaci%C3%B3n" target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp"><svg class="icono" aria-hidden="true"><use href="/img/iconos.svg#whatsapp"></use></svg></a>
+  </footer>
+  <link rel="stylesheet" href="https://pdcc.gdpr.es/pdcc.min.css">
+  <link rel="stylesheet" href="/css/panel-cookies.css">
+  <!-- FIN común:pie -->
+</body>
 </html>

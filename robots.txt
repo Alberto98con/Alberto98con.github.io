@@ -1,7 +1,7 @@
-# Robots.txt - Seliana Psicologia
+# Robots.txt - Seliana Psicología
 # https://selianapsicologia.com
 
-# Bots de busqueda permitidos
+# Bots de búsqueda permitidos
 User-agent: Googlebot
 Allow: /
 
@@ -74,8 +74,6 @@ Disallow: /
 # Reglas generales
 User-agent: *
 Allow: /
-Disallow: /aviso-cookies.html
-Disallow: /base-example/
 
 # Sitemap
 Sitemap: https://selianapsicologia.com/sitemap.xml
