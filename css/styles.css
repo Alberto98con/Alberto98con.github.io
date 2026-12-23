@@ -100,16 +100,19 @@ a:hover > .enlace .icono, .enlace:hover .icono { translate: .3rem 0; }
 }
 
 /* ---------- Portada: el perfil del logotipo mirando a la foto ---------- */
-.portada { --alto: clamp(17.5rem, 74vw, 25rem); --lado: .8; position: relative; overflow: clip; padding-top: var(--alto); }
-.portada__foto { position: absolute; top: 0; right: 0; left: calc(50% - (var(--lado) - .53) * var(--alto)); height: var(--alto); }
+/* --izq: borde izquierdo del perfil. --orilla: el mismo margen derecho que el resto de la página. */
+.portada { --alto: clamp(14.5rem, 74vw, max(25rem, 48vw)); --izq: calc(var(--margen) - .36 * var(--alto)); --orilla: max(var(--margen), 50% - 38.5rem); position: relative; overflow: clip visible; margin-top: clamp(1.25rem, 3vw, 2.25rem); padding-top: var(--alto); }
+.portada__foto { position: absolute; top: 0; right: var(--orilla); left: calc(var(--izq) + .53 * var(--alto)); height: var(--alto); overflow: hidden; border-radius: 0 1.5rem 1.5rem 0; }
 .portada__foto img { width: 100%; height: 100%; object-fit: cover; object-position: var(--enfoque, 50% 50%); }
-.portada__perfil { position: absolute; top: -1px; left: calc(50% - var(--lado) * var(--alto)); height: calc(var(--alto) + 2px); width: auto; max-width: none; aspect-ratio: 380 / 400; view-transition-name: perfil; }
+.portada__perfil { position: absolute; top: -1px; left: var(--izq); height: calc(var(--alto) + 2px); width: auto; max-width: none; aspect-ratio: 380 / 400; view-transition-name: perfil; }
 .portada__texto { position: relative; padding: 2rem var(--margen) 0; }
 .portada__texto > p:not([class]) { color: var(--tinta-suave); font-size: 1.1875rem; line-height: 1.5; max-width: 32rem; margin-top: 1.25rem; }
 .portada .acciones { margin-top: 1.75rem; }
-@media (min-width: 900px) {
-  .portada { --alto: max(33rem, min(46rem, 100svh - var(--cabecera), 54vw)); --lado: .67; height: var(--alto); padding: 0; display: grid; align-items: center; }
-  .portada__texto { width: calc(50% - .215 * var(--alto)); padding: 0 0 0 max(var(--margen), 50% - 38.5rem); padding-left: max(var(--margen), 50vw - 38.5rem); }
+@media (min-width: 1180px) {
+  .portada { --alto: max(31rem, min(42rem, 100svh - var(--cabecera) - 4.5rem, 46.5vw)); --izq: calc(50% - .74 * var(--alto)); min-height: var(--alto); padding: 0; display: grid; align-items: center; }
+  .portada__texto { width: calc(var(--izq) + .45 * var(--alto)); padding: 0 0 0 max(var(--margen), 50vw - 38.5rem); }
+  .portada__texto > p:not([class]) { max-width: calc(100% - 1.25rem); }
+  .portada .boton { padding-inline: clamp(1.2rem, 1.75vw, 1.6rem); }
 }
 
 /* ---------- Apertura de las páginas interiores: la foto se ve entera, sin recortes ---------- */
@@ -139,9 +142,9 @@ a:hover > .enlace .icono, .enlace:hover .icono { translate: .3rem 0; }
 .servicio .enlace:focus-visible { outline: none; }
 .servicio:has(:focus-visible) { outline: 3px solid var(--azul); outline-offset: 2px; border-radius: .5rem; }
 .servicios__visor { display: none; }
-@media (min-width: 900px) {
-  .servicios__cabeza { grid-template-columns: 1.35fr 1fr; align-items: end; }
-  .servicios__rejilla { display: grid; grid-template-columns: 20rem 1fr; gap: clamp(3rem, 7vw, 7rem); align-items: start; }
+@media (min-width: 900px) { .servicios__cabeza { grid-template-columns: 1.35fr 1fr; align-items: end; } }
+@media (min-width: 1100px) {
+  .servicios__rejilla { display: grid; grid-template-columns: clamp(15rem, 24vw, 20rem) 1fr; gap: clamp(3rem, 7vw, 7rem); align-items: start; }
   .servicios__visor { display: block; position: sticky; top: calc(var(--cabecera) + 2rem); height: 30rem; }
   .servicios__visor img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; border-radius: 1.25rem; visibility: hidden; opacity: 0; scale: 1.02; transition: opacity .45s var(--salida), scale .7s var(--salida), visibility 0s .45s; }
   .servicios__visor img:first-child { visibility: visible; opacity: 1; scale: 1; }
@@ -400,7 +403,7 @@ a:hover > .enlace .icono, .enlace:hover .icono { translate: .3rem 0; }
 .tabla :is(th, td) { padding: .75rem 1rem; vertical-align: top; }
 .tabla td { border-top: 1px solid var(--linea); }
 .tabla td:nth-child(2) { font-weight: 600; }
-.perdida { display: grid; overflow: clip; gap: 1.25rem; justify-items: start; padding-block: clamp(3rem, 9vw, 8rem); }
+.perdida { display: grid; overflow: clip; gap: 1.25rem; justify-items: center; text-align: center; padding-block: clamp(3rem, 9vw, 8rem); }
 .perdida .hilo { max-width: 40rem; animation: none; }
 
 /* ---------- Pie ---------- */
