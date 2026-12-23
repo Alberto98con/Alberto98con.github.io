@@ -1,2 +1,7 @@
-# Cloudflare Pages redirects
-/psicologia-infanto-juvenil.html  /infanto-juvenil.html  301
+# Redirecciones de Cloudflare Pages
+/psicologia-infanto-juvenil.html  /infanto-juvenil  301
+/psicologia-infanto-juvenil  /infanto-juvenil  301
+/citas  /calendar  302
+/Backups/*  /  301
+/tools/*  /  302
+/LEEME.md  /  302

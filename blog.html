@@ -1,519 +1,178 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="es">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <!-- PD Cookie Consent: debe ir ANTES de cualquier otro <script> o <link> del <head> -->
-    <link rel="stylesheet" href="https://pdcc.gdpr.es/pdcc.min.css" />
-    <script charset="utf-8" src="https://pdcc.gdpr.es/pdcc.min.js"></script>
-    <script type="text/javascript">
-      PDCookieConsent.config({
-        brand: {
-          dev: true,
-          name: "ONCIBER",
-          url: "https://onciber.com",
-          websiteOwner: "",
-        },
-        showRejectButton: true,
-        cookiePolicyLink: "https://selianapsicologia.com/aviso-cookies.html",
-        hideModalIn: ["https://selianapsicologia.com/aviso-cookies.html"],
-        styles: {
-          primaryButton: { bgColor: "#EEEEEE", txtColor: "#333333" },
-          secondaryButton: { bgColor: "#62C6C6", txtColor: "#333333" },
-          rejectButton: { bgColor: "#EEEEEE", txtColor: "#333333" },
-        },
-      });
-    </script>
-    <!-- End PD Cookie Consent -->
-    <script>
-      (function (w, d, s, l, i) {
-        w[l] = w[l] || [];
-        w[l].push({ "gtm.start": new Date().getTime(), event: "gtm.js" });
-        var f = d.getElementsByTagName(s)[0],
-          j = d.createElement(s),
-          dl = l != "dataLayer" ? "&l=" + l : "";
-        j.async = true;
-        j.src = "https://www.googletagmanager.com/gtm.js?id=" + i + dl;
-        f.parentNode.insertBefore(j, f);
-      })(window, document, "script", "dataLayer", "GTM-56KZNXGG");
-    </script>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Blog de psicología: salud mental, familia y bienestar | Seliana Psicología</title>
+  <meta name="description" content="Artículos de psicología escritos por profesionales: adolescencia, relaciones, duelo, alimentación, embarazo y salud mental explicados con claridad.">
+  <!-- INICIO común:cabeza -->
+  <link rel="canonical" href="https://selianapsicologia.com/blog">
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <meta name="theme-color" content="#f3faf7">
+  <link rel="preload" href="/fonts/lexend.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/fonts/atkinson.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/css/styles.css">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Seliana Psicología">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:url" content="https://selianapsicologia.com/blog">
+  <meta property="og:title" content="Blog de psicología: salud mental, familia y bienestar">
+  <meta property="og:description" content="Artículos de psicología escritos por profesionales: adolescencia, relaciones, duelo, alimentación, embarazo y salud mental explicados con claridad.">
+  <meta property="og:image" content="https://selianapsicologia.com/img/compartir/blog.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="speculationrules">{"prefetch":[{"where":{"href_matches":"/*"},"eagerness":"moderate"}]}</script>
+  <script src="/js/main.js" defer></script>
+  <script src="https://pdcc.gdpr.es/pdcc.min.js" defer></script>
+  <script src="/js/consentimiento.js" defer></script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Inicio","item":"https://selianapsicologia.com/"},{"@type":"ListItem","position":2,"name":"Nuestro blog","item":"https://selianapsicologia.com/blog"}]}]}</script>
+  <!-- FIN común:cabeza -->
+</head>
+<body>
+  <!-- INICIO común:menú -->
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
+  <header class="cabecera">
+    <div class="ancho cabecera__fila">
+      <a class="cabecera__logo" href="/" aria-label="Seliana Psicología, inicio"><img src="/img/marca/logotipo.svg" alt="" width="211" height="36"></a>
+      <button class="cabecera__abrir" type="button" popovertarget="menu" aria-label="Abrir el menú"><svg class="icono" aria-hidden="true"><use href="/img/iconos.svg#menu"></use></svg></button>
+      <nav class="menu" id="menu" popover aria-label="Principal">
+        <button class="menu__cerrar" type="button" popovertarget="menu" popovertargetaction="hide" aria-label="Cerrar el menú"><svg class="icono" aria-hidden="true"><use href="/img/iconos.svg#cerrar"></use></svg></button>
+        <ul>
+        <li><a href="/">Inicio</a></li>
+        <li><a href="/infanto-juvenil">Infanto-juvenil</a></li>
+        <li><a href="/equipo">Equipo</a></li>
+        <li><a href="https://maps.app.goo.gl/kr43FHaDE1PQ2jXPA" target="_blank" rel="noopener">Ubicación</a></li>
+        <li><a href="/blog" aria-current="page">Blog</a></li>
+        <li><a class="boton boton--menu" href="/calendar">Pedir cita</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <!-- FIN común:menú -->
 
-    <title>
-      Seliana Blog - Articulos sobre psicologia y bienestar emocional
-    </title>
-    <link
-      rel="shortcut icon"
-      href="./images/logotipoP.jpg"
-      type="image/x-icon"
-    />
-    <link rel="stylesheet" href="./css/normalize.css" />
-    <link rel="stylesheet" href="./css/styles.css" />
-    <meta name="theme-color" content="#0C1B2A" />
+  <main id="contenido">
+    <section class="apertura apertura--panoramica ancho">
+      <div class="apertura__texto">
+        <nav class="migas" aria-label="Estás en"><ol><li><a href="/">Inicio</a></li><li aria-current="page">Nuestro blog</li></ol></nav>
+        <h1>Seliana Blog</h1>
+        <p>Explorando juntos la psicología.</p>
+      </div>
+      <img class="apertura__foto" src="/img/lectura-cafe-1296.webp" srcset="/img/lectura-cafe-640.webp 640w, /img/lectura-cafe-1296.webp 1296w" sizes="(min-width: 900px) 50rem, 92vw" alt="Libro abierto junto a una taza de café" width="1296" height="500" fetchpriority="high">
+    </section>
 
-    <script
-      async
-      src="https://www.googletagmanager.com/gtag/js?id=G-1X37S8B7BK"
-    ></script>
-    <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag() {
-        dataLayer.push(arguments);
-      }
-      gtag("js", new Date());
-      gtag("config", "G-1X37S8B7BK");
-    </script>
+    <section class="blog seccion" aria-label="Artículos">
+      <div class="ancho">
+        <fieldset class="filtro">
+          <legend class="solo-lector">Filtrar artículos por tema</legend>
+          <label><input type="radio" name="tema" id="f-todos" checked> Todos</label>
+          <label><input type="radio" name="tema" id="f-salud"> Salud mental</label>
+          <label><input type="radio" name="tema" id="f-alimentacion"> Alimentación</label>
+          <label><input type="radio" name="tema" id="f-neuro"> Neuropsicología</label>
+          <label><input type="radio" name="tema" id="f-infantil"> Infantil</label>
+          <label><input type="radio" name="tema" id="f-laboral"> Laboral</label>
+        </fieldset>
+        <div class="fichas fichas--blog">
+          <article class="ficha" data-tema="infantil salud">
+            <div class="ficha__marco"><img class="ficha__foto" src="/img/aglomeracion-adolescentes-960.webp" srcset="/img/aglomeracion-adolescentes-480.webp 480w, /img/aglomeracion-adolescentes-960.webp 960w" sizes="(min-width: 1000px) 37rem, (min-width: 640px) 46vw, 92vw" alt="Grupo de adolescentes" width="1440" height="838" loading="lazy" decoding="async"></div>
+            <h2><a href="/articulos/bandas_adolescentes">¿Etapa rebelde? La psicología detrás del comportamiento adolescente</a></h2>
+            <p class="ficha__pie">Alberto Moraleda Olivares, <time datetime="2026-05-23">23 de mayo de 2026</time></p>
+            <ul class="etiquetas"><li>Infantil</li><li>Salud mental</li></ul>
+          </article>
+          <article class="ficha" data-tema="alimentacion">
+            <div class="ficha__marco"><img class="ficha__foto" src="/img/hamburguesa-960.webp" srcset="/img/hamburguesa-480.webp 480w, /img/hamburguesa-960.webp 960w" sizes="(min-width: 1000px) 37rem, (min-width: 640px) 46vw, 92vw" alt="Hamburguesa con patatas fritas" width="960" height="638" loading="lazy" decoding="async"></div>
+            <h2><a href="/articulos/perdida_peso">Cómo perder peso rápidamente según la psicología</a></h2>
+            <p class="ficha__pie">Alberto Moraleda Olivares, <time datetime="2025-09-01">1 de septiembre de 2025</time></p>
+            <ul class="etiquetas"><li>Alimentación</li></ul>
+          </article>
+          <article class="ficha" data-tema="laboral neuro">
+            <div class="ficha__marco"><img class="ficha__foto" src="/img/ovejas-640.webp" alt="Dos ovejas balando a la vez" width="640" height="385" loading="lazy" decoding="async"></div>
+            <h2><a href="/articulos/efecto_dunning_kruger">Efecto Dunning-Kruger: cuando creer saber mucho es saber poco</a></h2>
+            <p class="ficha__pie">Alberto Moraleda Olivares, <time datetime="2025-08-25">25 de agosto de 2025</time></p>
+            <ul class="etiquetas"><li>Neuropsicología</li><li>Laboral</li></ul>
+          </article>
+          <article class="ficha" data-tema="salud">
+            <div class="ficha__marco"><img class="ficha__foto" src="/img/pajaros-discusion-640.webp" alt="Dos pájaros que parecen discutir" width="640" height="427" loading="lazy" decoding="async"></div>
+            <h2><a href="/articulos/relaciones_toxicas">¿Por qué enganchan tanto las relaciones tóxicas?</a></h2>
+            <p class="ficha__pie">Alberto Moraleda Olivares, <time datetime="2025-06-25">25 de junio de 2025</time></p>
+            <ul class="etiquetas"><li>Salud mental</li></ul>
+          </article>
+          <article class="ficha" data-tema="salud">
+            <div class="ficha__marco"><img class="ficha__foto" src="/img/apoyo-anciano-480.webp" alt="Dos personas dándose la mano" width="1200" height="800" loading="lazy" decoding="async"></div>
+            <h2><a href="/articulos/duelo_suicidio">El duelo por suicidio: comprensión para ofrecer apoyo eficaz</a></h2>
+            <p class="ficha__pie">Alberto Moraleda Olivares, <time datetime="2025-01-16">16 de enero de 2025</time></p>
+            <ul class="etiquetas"><li>Salud mental</li></ul>
+          </article>
+          <article class="ficha" data-tema="alimentacion infantil">
+            <div class="ficha__marco"><img class="ficha__foto" src="/img/plato-vacio-480.webp" alt="Plato de comida vacío con una cinta métrica amarilla" width="1200" height="800" loading="lazy" decoding="async"></div>
+            <h2><a href="/articulos/redes_tca">Redes sociales y trastornos de la conducta alimentaria</a></h2>
+            <p class="ficha__pie">Alberto Moraleda Olivares, <time datetime="2024-12-08">8 de diciembre de 2024</time></p>
+            <ul class="etiquetas"><li>Alimentación</li><li>Infantil</li></ul>
+          </article>
+          <article class="ficha" data-tema="salud neuro">
+            <div class="ficha__marco"><img class="ficha__foto" src="/img/videojuego-ejercicio-640.webp" alt="Chica jugando a un videojuego de ejercicio" width="640" height="427" loading="lazy" decoding="async"></div>
+            <h2><a href="/articulos/ejercicio_y_videojuegos">Ejercicio físico y videojuegos: aliados para la salud mental</a></h2>
+            <p class="ficha__pie">Alberto Moraleda Olivares, <time datetime="2024-12-06">6 de diciembre de 2024</time></p>
+            <ul class="etiquetas"><li>Salud mental</li><li>Neuropsicología</li></ul>
+          </article>
+          <article class="ficha" data-tema="salud infantil">
+            <div class="ficha__marco"><img class="ficha__foto" src="/img/embarazo-300.webp" alt="Pareja esperando un bebé" width="300" height="200" loading="lazy" decoding="async"></div>
+            <h2><a href="/articulos/perinatal">Psicología perinatal: qué es y por qué es importante</a></h2>
+            <p class="ficha__pie">Alberto Moraleda Olivares, <time datetime="2024-10-24">24 de octubre de 2024</time></p>
+            <ul class="etiquetas"><li>Salud mental</li><li>Infantil</li></ul>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
 
-    <meta
-      name="title"
-      content="Seliana Blog - Articulos sobre psicologia y bienestar emocional"
-    />
-    <meta
-      name="description"
-      content="Blog de Seliana Psicologia. Mantente informado sobre los ultimos avances y noticias sobre psicologia, salud mental y bienestar emocional."
-    />
-    <meta
-      name="keywords"
-      content="blog psicologia, articulos salud mental, bienestar emocional, psicologia infantil, terapia online, Seliana Blog"
-    />
-    <meta name="robots" content="index, follow" />
-
-    <meta property="og:type" content="website" />
-    <meta
-      property="og:title"
-      content="Seliana Blog - Articulos sobre psicologia"
-    />
-    <meta
-      property="og:description"
-      content="Blog de Seliana Psicologia. Articulos sobre psicologia, salud mental y bienestar emocional."
-    />
-    <meta
-      property="og:image"
-      content="https://selianapsicologia.com/images/logotipoG.jpg"
-    />
-    <meta property="og:url" content="https://selianapsicologia.com/blog.html" />
-    <meta property="og:locale" content="es_ES" />
-
-    <meta property="twitter:card" content="summary_large_image" />
-    <meta
-      property="twitter:title"
-      content="Seliana Blog - Articulos sobre psicologia"
-    />
-    <meta
-      property="twitter:description"
-      content="Blog de Seliana Psicologia. Articulos sobre psicologia, salud mental y bienestar emocional."
-    />
-    <meta
-      property="twitter:image"
-      content="https://selianapsicologia.com/images/logotipoG.jpg"
-    />
-
-    <link rel="canonical" href="https://selianapsicologia.com/blog.html" />
-
-    <script type="application/ld+json">
-      {
-        "@context": "https://schema.org",
-        "@type": "Organization",
-        "name": "Seliana Psicologia",
-        "url": "https://selianapsicologia.com",
-        "logo": "https://selianapsicologia.com/images/logotipoG.jpg",
-        "contactPoint": {
-          "@type": "ContactPoint",
-          "telephone": "+34-681-025-888",
-          "contactType": "Customer Service",
-          "areaServed": "ES",
-          "availableLanguage": "Spanish"
-        },
-        "sameAs": [
-          "https://www.instagram.com/selianapsicologia",
-          "https://www.facebook.com/selianapsicologia",
-          "https://www.twitter.com/selianapsicologia"
-        ]
-      }
-    </script>
-  </head>
-
-  <body>
-    <noscript
-      ><iframe
-        src="https://www.googletagmanager.com/ns.html?id=GTM-56KZNXGG"
-        height="0"
-        width="0"
-        style="display: none; visibility: hidden"
-      ></iframe
-    ></noscript>
-
-    <nav class="nav" id="nav">
-      <a href="./index.html" class="nav__logo">Seliana Psicologia</a>
-      <ul class="nav__menu" id="nav-menu">
-        <li><a href="./index.html">Inicio</a></li>
-        <li><a href="./infanto-juvenil.html">Infanto-Juvenil</a></li>
-        <li><a href="./equipo.html">Equipo</a></li>
-        <li>
-          <a
-            href="https://maps.app.goo.gl/kr43FHaDE1PQ2jXPA"
-            target="_blank"
-            rel="noopener"
-            >Ubicacion</a
-          >
-        </li>
-        <li><a href="./calendar.html">Citas</a></li>
-        <li><a href="./blog.html">Blog</a></li>
+  <!-- INICIO común:pie -->
+  <footer class="pie">
+    <div class="ancho pie__rejilla">
+      <div class="pie__marca">
+        <img src="/img/marca/logotipo-claro.svg" alt="Seliana Psicología" width="246" height="42" loading="lazy">
+        <p>Promoviendo tu bienestar emocional con profesionales cualificados en toda España.</p>
+        <ul class="pie__redes">
+          <li><a href="https://www.facebook.com/profile.php?id=61567056280449" target="_blank" rel="noopener" aria-label="Facebook"><svg class="icono" aria-hidden="true"><use href="/img/iconos.svg#facebook"></use></svg></a></li>
+          <li><a href="https://www.instagram.com/selianapsicologia/" target="_blank" rel="noopener" aria-label="Instagram"><svg class="icono" aria-hidden="true"><use href="/img/iconos.svg#instagram"></use></svg></a></li>
+          <li><a href="https://wa.me/34681025888?text=Hola%2C%20me%20gustar%C3%ADa%20recibir%20informaci%C3%B3n" target="_blank" rel="noopener" aria-label="WhatsApp"><svg class="icono" aria-hidden="true"><use href="/img/iconos.svg#whatsapp"></use></svg></a></li>
+          <li><a href="https://x.com/SelianaPsico" target="_blank" rel="noopener" aria-label="X (antes Twitter)"><svg class="icono" aria-hidden="true"><use href="/img/iconos.svg#x"></use></svg></a></li>
+        </ul>
+      </div>
+      <nav aria-labelledby="pie-navegacion">
+        <h2 id="pie-navegacion">Navegación</h2>
+        <ul>
+          <li><a href="/">Inicio</a></li>
+          <li><a href="/infanto-juvenil">Infanto-juvenil</a></li>
+          <li><a href="/equipo">Equipo</a></li>
+          <li><a href="/#servicios">Servicios</a></li>
+          <li><a href="/calendar">Pedir cita</a></li>
+          <li><a href="/blog">Blog</a></li>
+        </ul>
+      </nav>
+      <div>
+        <h2>Contacto</h2>
+        <ul>
+          <li><a href="tel:+34681025888">681 025 888</a></li>
+          <li><a href="mailto:alberto@selianapsicologia.com">alberto@selianapsicologia.com</a></li>
+          <li><a href="https://maps.app.goo.gl/kr43FHaDE1PQ2jXPA" target="_blank" rel="noopener">Calle Santas Justa y Rufina, 48<br>45700 Consuegra (Toledo)</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="ancho pie__final">
+      <p>Todos los derechos reservados © Seliana Psicología</p>
+      <ul>
+        <li><a href="/aviso-legal">Aviso legal</a></li>
+        <li><a href="/aviso-cookies">Política de cookies</a></li>
+        <li><a href="/aviso-cookies" class="pdcc-open-modal">Panel de cookies</a></li>
       </ul>
-      <button
-        class="nav__toggle"
-        id="nav-toggle"
-        aria-label="Abrir menu de navegacion"
-      >
-        <svg
-          xmlns="http://www.w3.org/2000/svg"
-          viewBox="0 0 24 24"
-          fill="currentColor"
-        >
-          <path
-            fill-rule="evenodd"
-            d="M3 5.25a.75.75 0 0 1 .75-.75h16.5a.75.75 0 0 1 0 1.5H3.75A.75.75 0 0 1 3 5.25Zm0 4.5A.75.75 0 0 1 3.75 9h16.5a.75.75 0 0 1 0 1.5H3.75A.75.75 0 0 1 3 9.75Zm0 4.5a.75.75 0 0 1 .75-.75h16.5a.75.75 0 0 1 0 1.5H3.75a.75.75 0 0 1-.75-.75Zm0 4.5a.75.75 0 0 1 .75-.75h16.5a.75.75 0 0 1 0 1.5H3.75a.75.75 0 0 1-.75-.75Z"
-            clip-rule="evenodd"
-          />
-        </svg>
-      </button>
-    </nav>
-
-    <!-- Hero -->
-    <header class="hero hero--page hero--blog">
-      <div class="hero__inner">
-        <p class="hero__eyebrow">Nuestro Blog</p>
-        <h1 class="hero__title">Seliana Blog</h1>
-        <p class="hero__subtitle">Explorando juntos la psicologia.</p>
-      </div>
-    </header>
-
-    <main>
-      <section class="blog-filter">
-        <input
-          type="radio"
-          name="blog-category"
-          id="filter-todos"
-          value="Todos"
-          checked
-          hidden
-        />
-        <input
-          type="radio"
-          name="blog-category"
-          id="filter-salud"
-          value="Salud"
-          hidden
-        />
-        <input
-          type="radio"
-          name="blog-category"
-          id="filter-alimentacion"
-          value="Alimentacion"
-          hidden
-        />
-        <input
-          type="radio"
-          name="blog-category"
-          id="filter-neuro"
-          value="Neuro"
-          hidden
-        />
-        <input
-          type="radio"
-          name="blog-category"
-          id="filter-infa"
-          value="Infa"
-          hidden
-        />
-        <input
-          type="radio"
-          name="blog-category"
-          id="filter-laboral"
-          value="Laboral"
-          hidden
-        />
-
-        <div class="blog-filter__categories">
-          <label for="filter-todos">Todos</label>
-          <label for="filter-salud">Salud Mental</label>
-          <label for="filter-alimentacion">Alimentacion</label>
-          <label for="filter-neuro">Neuropsicologia</label>
-          <label for="filter-infa">Infantil</label>
-          <label for="filter-laboral">Laboral</label>
-        </div>
-
-        <div class="blog-posts">
-          <article class="blog-post" data-category="Infa Salud">
-            <a href="./articulos/bandas_adolescentes.html"
-              ><div class="blog-post__image">
-                <img
-                  src="./images/Articulos/aglomeracion-adolescentes.webp"
-                  alt="Grupo de adolescentes"
-                  loading="lazy"
-                /></div
-            ></a>
-            <div class="blog-post__content">
-              <h3 class="blog-post__title">
-                ¿Etapa rebelde? La psicología detrás del comportamiento
-                adolescente.
-              </h3>
-              <span class="blog-post__date">Alberto Moraleda Olivares</span>
-              <ul class="blog-post__tags">
-                <li>Infantil</li>
-                <li>Salud Mental</li>
-              </ul>
-              <a
-                href="./articulos/bandas_adolescentes.html"
-                class="blog-post__btn"
-                >Leer articulo &rarr;</a
-              >
-            </div>
-          </article>
-
-          <article class="blog-post" data-category="Alimentacion">
-            <a href="./articulos/perdida_peso.html"
-              ><div class="blog-post__image">
-                <img
-                  src="./images/Articulos/hamburguesa.webp"
-                  alt="Perdida de peso"
-                  loading="lazy"
-                /></div
-            ></a>
-            <div class="blog-post__content">
-              <h3 class="blog-post__title">
-                Como perder peso rapidamente segun la psicologia
-              </h3>
-              <span class="blog-post__date">Alberto Moraleda Olivares</span>
-              <ul class="blog-post__tags">
-                <li>Alimentacion</li>
-              </ul>
-              <a href="./articulos/perdida_peso.html" class="blog-post__btn"
-                >Leer articulo &rarr;</a
-              >
-            </div>
-          </article>
-
-          <article class="blog-post" data-category="Laboral Neuro">
-            <a href="./articulos/efecto_dunning_kruger.html"
-              ><div class="blog-post__image">
-                <img
-                  src="./images/Articulos/ovejas.jpg"
-                  alt="Efecto Dunning-Kruger"
-                  loading="lazy"
-                /></div
-            ></a>
-            <div class="blog-post__content">
-              <h3 class="blog-post__title">
-                Efecto Dunning-Kruger: cuando creer saber mucho es saber poco
-              </h3>
-              <span class="blog-post__date">Alberto Moraleda Olivares</span>
-              <ul class="blog-post__tags">
-                <li>Neuropsicologia</li>
-                <li>Laboral</li>
-              </ul>
-              <a
-                href="./articulos/efecto_dunning_kruger.html"
-                class="blog-post__btn"
-                >Leer articulo &rarr;</a
-              >
-            </div>
-          </article>
-
-          <article class="blog-post" data-category="Salud">
-            <a href="./articulos/relaciones_toxicas.html"
-              ><div class="blog-post__image">
-                <img
-                  src="./images/Articulos/pajaro_discusion.webp"
-                  alt="Relaciones toxicas"
-                  loading="lazy"
-                /></div
-            ></a>
-            <div class="blog-post__content">
-              <h3 class="blog-post__title">
-                ¿Por qué enganchan tanto las relaciones tóxicas?
-              </h3>
-              <span class="blog-post__date">Alberto Moraleda Olivares</span>
-              <ul class="blog-post__tags">
-                <li>Salud Mental</li>
-              </ul>
-              <a
-                href="./articulos/relaciones_toxicas.html"
-                class="blog-post__btn"
-                >Leer articulo &rarr;</a
-              >
-            </div>
-          </article>
-
-          <article class="blog-post" data-category="Salud">
-            <a href="./articulos/duelo_suicidio.html"
-              ><div class="blog-post__image">
-                <img
-                  src="./images/Articulos/apoyo_anciano.webp"
-                  alt="Duelo por suicidio"
-                  loading="lazy"
-                /></div
-            ></a>
-            <div class="blog-post__content">
-              <h3 class="blog-post__title">
-                El Duelo por Suicidio: Comprensión para ofrecer apoyo eficaz
-              </h3>
-              <span class="blog-post__date">Alberto Moraleda Olivares</span>
-              <ul class="blog-post__tags">
-                <li>Salud Mental</li>
-              </ul>
-              <a href="./articulos/duelo_suicidio.html" class="blog-post__btn"
-                >Leer articulo &rarr;</a
-              >
-            </div>
-          </article>
-
-          <article class="blog-post" data-category="Alimentacion Infa">
-            <a href="./articulos/redes_tca.html"
-              ><div class="blog-post__image">
-                <img
-                  src="./images/plato_vacio.webp"
-                  alt="Redes sociales y TCA"
-                  loading="lazy"
-                /></div
-            ></a>
-            <div class="blog-post__content">
-              <h3 class="blog-post__title">
-                Redes Sociales y Trastornos de la Conducta Alimentaria
-              </h3>
-              <span class="blog-post__date">Alberto Moraleda Olivares</span>
-              <ul class="blog-post__tags">
-                <li>Alimentacion</li>
-                <li>Infantil</li>
-              </ul>
-              <a href="./articulos/redes_tca.html" class="blog-post__btn"
-                >Leer articulo &rarr;</a
-              >
-            </div>
-          </article>
-
-          <article class="blog-post" data-category="Salud Neuro">
-            <a href="./articulos/ejercicio_y_videojuegos.html"
-              ><div class="blog-post__image">
-                <img
-                  src="./images/ringfit.webp"
-                  alt="Ejercicio y videojuegos"
-                  loading="lazy"
-                /></div
-            ></a>
-            <div class="blog-post__content">
-              <h3 class="blog-post__title">
-                Ejercicio Fisico y Videojuegos: aliados para la salud mental
-              </h3>
-              <span class="blog-post__date">Alberto Moraleda Olivares</span>
-              <ul class="blog-post__tags">
-                <li>Salud Mental</li>
-                <li>Neuropsicología</li>
-              </ul>
-              <a
-                href="./articulos/ejercicio_y_videojuegos.html"
-                class="blog-post__btn"
-                >Leer articulo &rarr;</a
-              >
-            </div>
-          </article>
-
-          <article class="blog-post" data-category="Salud Infa">
-            <a href="./articulos/perinatal.html"
-              ><div class="blog-post__image">
-                <img
-                  src="./images/Embarazo.jpg"
-                  alt="Psicologia perinatal"
-                  loading="lazy"
-                /></div
-            ></a>
-            <div class="blog-post__content">
-              <h3 class="blog-post__title">
-                Psicologia Perinatal: que es y por que es importante
-              </h3>
-              <span class="blog-post__date">Alberto Moraleda Olivares</span>
-              <ul class="blog-post__tags">
-                <li>Salud Mental</li>
-                <li>Infantil</li>
-              </ul>
-              <a href="./articulos/perinatal.html" class="blog-post__btn"
-                >Leer articulo &rarr;</a
-              >
-            </div>
-          </article>
-        </div>
-      </section>
-    </main>
-
-    <footer class="footer">
-      <div class="container">
-        <div class="footer__main">
-          <div class="footer__brand">
-            <span class="footer__brand-name">Seliana Psicologia</span>
-            <p class="footer__brand-text">
-              Promoviendo tu bienestar emocional con profesionales cualificados
-              en toda Espana.
-            </p>
-            <div class="footer__social">
-              <a
-                href="https://www.facebook.com/profile.php?id=61567056280449"
-                aria-label="Facebook"
-                ><img src="./images/facebook.svg" alt="Facebook"
-              /></a>
-              <a
-                href="https://www.instagram.com/selianapsicologia/"
-                aria-label="Instagram"
-                ><img src="./images/instagram.svg" alt="Instagram"
-              /></a>
-              <a href="tel:+34681025888" aria-label="WhatsApp"
-                ><img src="./images/whatsapp.svg" alt="WhatsApp"
-              /></a>
-              <a href="https://x.com/SelianaPsico" aria-label="Twitter"
-                ><img src="./images/twitter.svg" alt="Twitter"
-              /></a>
-            </div>
-          </div>
-          <div>
-            <h4 class="footer__heading">Navegacion</h4>
-            <ul class="footer__links">
-              <li><a href="./index.html">Inicio</a></li>
-              <li><a href="./infanto-juvenil.html">Infanto-Juvenil</a></li>
-              <li><a href="./equipo.html">Equipo</a></li>
-            </ul>
-          </div>
-          <div>
-            <h4 class="footer__heading">Servicios</h4>
-            <ul class="footer__links">
-              <li><a href="./calendar.html">Pedir cita</a></li>
-              <li><a href="./blog.html">Blog</a></li>
-              <li>
-                <a
-                  href="https://maps.app.goo.gl/Vbe27phrb9b7k3PU8"
-                  target="_blank"
-                  rel="noopener"
-                  >Ubicacion</a
-                >
-              </li>
-            </ul>
-          </div>
-          <div>
-            <h4 class="footer__heading">Contacto</h4>
-            <ul class="footer__links">
-              <li><a href="tel:+34681025888">681 025 888</a></li>
-              <li><a href="mailto:alberto@selianapsicologia.com">Email</a></li>
-              <li><a href="./aviso-legal.html">Aviso legal</a></li><li><a href="./aviso-cookies.html">Política de cookies</a></li><li><a href="#" class="pdcc-open-modal">Panel de cookies</a></li>
-            </ul>
-          </div>
-        </div>
-      </div>
-      <div class="footer__bottom">
-        <div class="container">
-          <p class="footer__copyright">
-            Todos los derechos reservados &copy; Seliana Psicologia
-          </p>
-        </div>
-      </div>
-    </footer>
-
-    <script src="./js/main.js" defer></script>
-  </body>
+    </div>
+    <a class="whatsapp" href="https://wa.me/34681025888?text=Hola%2C%20me%20gustar%C3%ADa%20recibir%20informaci%C3%B3n" target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp"><svg class="icono" aria-hidden="true"><use href="/img/iconos.svg#whatsapp"></use></svg></a>
+  </footer>
+  <link rel="stylesheet" href="https://pdcc.gdpr.es/pdcc.min.css">
+  <link rel="stylesheet" href="/css/panel-cookies.css">
+  <!-- FIN común:pie -->
+</body>
 </html>
